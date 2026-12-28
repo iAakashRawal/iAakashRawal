@@ -1,333 +1,111 @@
-# AAKASH RAWAL
-
-### FRONTEND SYSTEM ENGINEER
+# Aakash Rawal
+### Frontend System Engineer
 
 **Designing interfaces. Engineering systems. Building for scale.**
 
-```text
-╭────────────────────────────────────────────────────────╮
-│                                                                  │
-│   AAKASH RAWAL                                                   │
-│   ─────────────────────────────────────────────────────│
-│                                                                  │
-│   FRONTEND SYSTEM ENGINEER                                       │
-│                                                                  │
-│   React / Next.js / TypeScript                                   │
-│                                                                  │
-│   Building scalable digital products with                        │
-│   performance, architecture and precision at the core.           │
-│                                                                  │
-╰────────────────────────────────────────────────────────╯
-```
+I’m a Software Developer specializing in **React, Next.js, and TypeScript**, focused on building scalable web applications, complex dashboards, and modern digital products.
 
-[ GitHub ] · [ LinkedIn ] · [ Email ]
+[GitHub](https://github.com/iAakashRawal) · [LinkedIn](#) · [Email](mailto:rawalakash37@gmail.com)
 
 ---
 
-## `01` — SYSTEM PROFILE
-
-```text
-ROLE
-Frontend Engineer
-
-SPECIALIZATION
-React / Next.js / TypeScript
-
-FOCUS
-Scalable UI Systems
-Design Systems
-Complex Dashboards
-Real-Time Interfaces
-Performance Engineering
-
-CURRENT MODE
-Building → Learning → Scaling
-```
+## About Me
 
-I build modern web applications where **UI engineering meets system architecture**.
+- 4+ years of experience in frontend development.
+- Building scalable SaaS platforms and enterprise applications.
+- Strong focus on reusable components and frontend architecture.
+- Experienced in dashboards, data-heavy applications, and real-time interfaces.
+- Interested in performance engineering and distributed systems.
 
-My work focuses on transforming complex product requirements into interfaces that are **fast, scalable, reusable and intuitive**.
+## Tech Stack
 
----
+**Frontend**
+- React.js · Next.js · TypeScript · JavaScript
+- HTML · CSS · Tailwind CSS
 
-## `02` — CORE TECHNOLOGY
+**UI & State Management**
+- Shadcn UI · Material UI · TanStack Query
+- TanStack Table · Redux · React Hook Form
 
-### FRONTEND
-
-```text
-React              ████████████████████
-Next.js            ████████████████████
-TypeScript         ████████████████████
-JavaScript         ███████████████████░
-HTML / CSS         ███████████████████░
-```
+**Backend & Infrastructure**
+- Node.js · Express.js · MongoDB · Redis
+- Docker · Linux · REST APIs
 
-### UI ENGINEERING
+## Selected Projects
 
-```text
-Tailwind CSS       ████████████████████
-ShadCN UI          ███████████████████░
-Material UI        ██████████████████░░
-Design Systems     ███████████████████░
-Responsive UI      ████████████████████
-```
+### 01. CrunchySMS
+**Enterprise SMS Gateway & Communication Platform**
 
-### DATA & STATE
+- SMS campaign management and delivery tracking.
+- Large-scale reporting and analytics.
+- Message archiving and delivery receipt processing.
+- Redis queues and background workers.
 
-```text
-TanStack Query     ███████████████████░
-TanStack Table     ███████████████████░
-Redux              ██████████████████░░
-React Hook Form    ███████████████████░
-```
+`Next.js` `React` `TypeScript` `Node.js` `MongoDB` `Redis`
 
-### BACKEND / INFRA
+### 02. Chati
+**WhatsApp Marketing & Automation Platform**
 
-```text
-Node.js            ████████████████░░░░
-Express            ███████████████░░░░░
-MongoDB            ████████████████░░░░
-Redis              ███████████████░░░░░
-Docker             ██████████████░░░░░░
-Linux              ███████████████░░░░░
-```
+- WhatsApp campaign management.
+- Visual chatbot and workflow builder.
+- Contact and template management.
+- Campaign analytics and reporting.
 
----
+`Next.js` `React` `TypeScript` `Node.js`
 
-## `03` — ENGINEERING CAPABILITIES
+### 03. IndEduNexa
+**School Management System**
 
-```text
-                         ┌─────────────────────┐
-                         │   PRODUCT SYSTEM    │
-                         └──────────┬──────────┘
-                                    │
-                 ┌──────────────────┼──────────────────┐
-                 ↓                  ↓                  ↓
-          ┌─────────────┐    ┌─────────────┐    ┌─────────────┐
-          │ UI SYSTEMS  │    │ DATA SYSTEMS │    │ API SYSTEMS │
-          └──────┬──────┘    └──────┬──────┘    └──────┬──────┘
-                 │                  │                  │
-                 ↓                  ↓                  ↓
-          Components          Tables / Forms       REST APIs
-          Design Systems      Query / Cache        Auth
-          Responsive UI       Large datasets       Rate limits
-          Accessibility       Real-time data       Idempotency
-```
+- Student, teacher, and staff management.
+- Attendance and academic management.
+- Dynamic marksheets and ID card generation.
+- Role-based dashboards and reporting.
 
----
+`Next.js` `React` `TypeScript` `MongoDB`
 
-# `04` — SELECTED BUILDS
+### 04. TrackQ
+**Employee Management & Tracking System**
 
-### `01 / ENTERPRISE CONTROL CENTER`
+- Employee management and tracking.
+- Role-based access and dashboards.
+- Workforce management workflows.
+- Centralized employee data.
 
-**Complex admin & analytics platform**
+`React` `Next.js` `TypeScript` `Node.js`
 
-A data-heavy interface designed around business operations, analytics and workflow management.
+## Engineering Interests
 
-```text
-→ Advanced data tables
-→ Server-side pagination
-→ Dynamic filtering
-→ Complex forms
-→ Role-based interfaces
-→ Reusable component architecture
-→ API-driven workflows
-```
-
-**STACK**
+- Frontend Architecture & Design Systems
+- Web Performance Optimization
+- Scalable SaaS Applications
+- Real-Time Applications
+- Distributed Systems
+- API Design & Integration
 
-`Next.js` `React` `TypeScript` `TanStack Table` `React Query` `Tailwind`
-
----
-
-### `02 / COMMUNICATION ENGINE`
-
-**Messaging & campaign management platform**
-
-A scalable interface for managing campaigns, message processing, reporting and large datasets.
-
-```text
-→ Campaign management
-→ Message tracking
-→ Reporting
-→ Archive management
-→ Real-time status
-→ Large dataset handling
-→ Background processing workflows
-```
-
-**STACK**
-
-`React` `Next.js` `TypeScript` `Node.js` `MongoDB` `Redis`
-
----
-
-### `03 / CAMPUS OS`
-
-**Modern school management platform**
-
-A modular management system connecting students, teachers, academics and administration.
-
-```text
-→ Student management
-→ Dynamic forms
-→ Attendance workflows
-→ Role-based dashboards
-→ Data management
-→ Responsive interfaces
-→ Modular architecture
-```
-
-**STACK**
-
-`Next.js` `React` `TypeScript` `Tailwind` `Node.js` `MongoDB`
-
----
-
-### `04 / FLOW ENGINE`
-
-**Visual workflow builder**
-
-A visual system for creating complex workflows without manually writing diagram syntax.
-
-```text
-→ Visual node editor
-→ Interactive connections
-→ Workflow generation
-→ Reusable components
-→ Diagram rendering
-→ User-friendly editing
-```
-
-**STACK**
-
-`React` `Next.js` `TypeScript` `Mermaid`
-
----
-
-# `05` — HOW I THINK
-
-```text
-                    COMPLEX PROBLEM
-                           │
-                           ↓
-                    ┌─────────────┐
-                    │ DECOMPOSE   │
-                    └──────┬──────┘
-                           ↓
-                    ┌─────────────┐
-                    │ ARCHITECT   │
-                    └──────┬──────┘
-                           ↓
-                    ┌─────────────┐
-                    │ COMPONENTS  │
-                    └──────┬──────┘
-                           ↓
-                    ┌─────────────┐
-                    │ OPTIMIZE    │
-                    └──────┬──────┘
-                           ↓
-                    ┌─────────────┐
-                    │   SCALE     │
-                    └─────────────┘
-```
-
-### Engineering principles
-
-`01` **Build reusable, not repetitive**
-
-`02` **Keep complexity behind simple interfaces**
-
-`03` **Optimize where it matters**
-
-`04` **Design for change**
-
-`05` **Treat performance as a feature**
-
----
-
-# `06` — CURRENTLY EXPLORING
-
-```text
-NEXT.JS ARCHITECTURE
-        ↓
-FRONTEND PERFORMANCE
-        ↓
-REAL-TIME SYSTEMS
-        ↓
-DISTRIBUTED SYSTEMS
-        ↓
-SCALABLE PRODUCT ARCHITECTURE
-```
-
----
-
-# `07` — ENGINEERING SIGNAL
-
-```text
-┌──────────────────────┬──────────────────────┐
-│ FRONTEND             │ SYSTEM THINKING      │
-├──────────────────────┼──────────────────────┤
-│ React                │ API Architecture     │
-│ Next.js              │ Authentication       │
-│ TypeScript           │ Rate Limiting        │
-│ Design Systems       │ Idempotency           │
-│ Data Tables          │ Redis                │
-│ Complex Forms        │ Background Jobs      │
-└──────────────────────┴──────────────────────┘
-```
-
----
-
-# `08` — GITHUB
+## GitHub Statistics
 
 <p align="center">
-
-### BUILD → SHIP → LEARN → REPEAT
-
+  <img src="https://github-readme-stats.vercel.app/api?username=iAakashRawal&show_icons=true&theme=github_dark&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iAakashRawal&layout=compact&theme=github_dark&hide_border=true" height="165" />
 </p>
 
-<p align="center">
+## Let's Connect
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=iAakashRawal\&show_icons=true\&theme=github_dark\&hide_border=true)
+Open to opportunities in:
 
-</p>
-
-<p align="center">
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=iAakashRawal\&layout=compact\&theme=github_dark\&hide_border=true)
-
-</p>
-
----
-
-# `09` — CONNECT
-
-```text
-OPEN TO
-
-Frontend Engineering
-Full-Stack Product Engineering
-React / Next.js Opportunities
-High-Scale Web Applications
-```
+- Frontend Engineering
+- React & Next.js Development
+- Full-Stack Product Engineering
+- Scalable Web Applications
 
 **Email:** [rawalakash37@gmail.com](mailto:rawalakash37@gmail.com)
 
-**GitHub:** @iAakashRawal
+**GitHub:** [@iAakashRawal](https://github.com/iAakashRawal)
 
 ---
 
-```text
-──────────────────────────────────────────────────────────────────
-
-              BUILDING THE INTERFACE OF TOMORROW.
-
-──────────────────────────────────────────────────────────────────
-```
-
 <p align="center">
-
-`REACT` · `NEXT.JS` · `TYPESCRIPT` · `SYSTEMS` · `PERFORMANCE`
-
+  **BUILDING THE INTERFACE OF TOMORROW.**
+  <br/>
+  React · Next.js · TypeScript · Engineering · Performance
 </p>
